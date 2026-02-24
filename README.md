@@ -163,13 +163,3 @@ The following files/folders are excluded using `.gitignore`:
 
 ---
 
-## Author
-
-Adarsh Raja
-M.Tech (Information Security) | GATE CSE Aspirant
-
----
-
-## License
-
-This project is for educational and research purposes.
